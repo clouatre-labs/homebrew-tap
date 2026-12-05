@@ -4,14 +4,14 @@ class Aptu < Formula
   license "Apache-2.0"
   
   if OS.mac? && Hardware::CPU.arm?
-    url "https://github.com/clouatre-labs/aptu/releases/download/v0.14.3/aptu-cli-0.14.3-aarch64-apple-darwin.tar.gz"
-    sha256 "f50cc6cb9d73138365895a743f06a1d93dc5ff5a31d1b65b2db63a673bf89e1d"
+    url "https://github.com/clouatre-labs/aptu/releases/download/v0.14.4/aptu-cli-0.14.4-aarch64-apple-darwin.tar.gz"
+    sha256 "c5aeb363a7e7926e98078164efbbac13430ccb3b78ff91c00002234f0e7d652c"
   elsif OS.linux? && Hardware::CPU.arm?
-    url "https://github.com/clouatre-labs/aptu/releases/download/v0.14.3/aptu-cli-0.14.3-aarch64-unknown-linux-musl.tar.gz"
-    sha256 "65c0dc428fd2371f416a371073675ff4ccccf76a39ba51cbd98b302076f574af"
+    url "https://github.com/clouatre-labs/aptu/releases/download/v0.14.4/aptu-cli-0.14.4-aarch64-unknown-linux-musl.tar.gz"
+    sha256 "f8199c50cd0c4203f5d0b1cf1089c72d37bf321439f088dddcf3ef2ba0372b70"
   elsif OS.linux? && Hardware::CPU.intel?
-    url "https://github.com/clouatre-labs/aptu/releases/download/v0.14.3/aptu-cli-0.14.3-x86_64-unknown-linux-musl.tar.gz"
-    sha256 "06dafa77366f9d3b6d50363f2bcacca45dfc42f0874305271f05767e701cf6b5"
+    url "https://github.com/clouatre-labs/aptu/releases/download/v0.14.4/aptu-cli-0.14.4-x86_64-unknown-linux-musl.tar.gz"
+    sha256 "679e72943834af41dcdb2066e508e82a5c40940ef4dc100364017a2548f77c4a"
   end
   
   def install
