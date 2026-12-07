@@ -4,14 +4,14 @@ class AptuCoder < Formula
   license "Apache-2.0"
 
   if OS.mac? && Hardware::CPU.arm?
-    url "https://github.com/clouatre-labs/aptu-coder/releases/download/v0.47.1/aptu-coder-0.47.1-aarch64-apple-darwin.tar.gz"
-    sha256 "863eb62b4466408320dde9f344ac9bcc16a388ca160d38a33918d3bb8b05d961"
+    url "https://github.com/clouatre-labs/aptu-coder/releases/download/v0.48.0/aptu-coder-0.48.0-aarch64-apple-darwin.tar.gz"
+    sha256 "7b2e4efc2695c95bd33707a9888623d48cd88f9c44b6c2a33e2a6f6571b3b389"
   elsif OS.linux? && Hardware::CPU.arm?
-    url "https://github.com/clouatre-labs/aptu-coder/releases/download/v0.47.1/aptu-coder-0.47.1-aarch64-unknown-linux-musl.tar.gz"
-    sha256 "6d3ebeb5d1b299148ee7b2b73377a5e605bd14a0be34644d1cce417f397c8346"
+    url "https://github.com/clouatre-labs/aptu-coder/releases/download/v0.48.0/aptu-coder-0.48.0-aarch64-unknown-linux-musl.tar.gz"
+    sha256 "588fda48811d090a943e70bbfdba063339842969d8bab89aa9a2626e48af095f"
   elsif OS.linux? && Hardware::CPU.intel?
-    url "https://github.com/clouatre-labs/aptu-coder/releases/download/v0.47.1/aptu-coder-0.47.1-x86_64-unknown-linux-musl.tar.gz"
-    sha256 "b448c95cf2dca4cfe3fcd71a1e812b9905f3efc837567dd39b83ebc370ee3dea"
+    url "https://github.com/clouatre-labs/aptu-coder/releases/download/v0.48.0/aptu-coder-0.48.0-x86_64-unknown-linux-musl.tar.gz"
+    sha256 "94ddaefa20b389ce34ae3ce84a6f0c34707dc599c0f4fac43082247495d47d59"
   end
 
   service do
