@@ -2,6 +2,7 @@ class AptuCoder < Formula
   desc "MCP server for code structure analysis using tree-sitter"
   homepage "https://github.com/clouatre-labs/aptu-coder"
   license "Apache-2.0"
+  deprecate! date: "2026-12-13", because: :repo_archived
 
   if OS.mac? && Hardware::CPU.arm?
     url "https://github.com/clouatre-labs/aptu-coder/releases/download/v0.49.0/aptu-coder-0.49.0-aarch64-apple-darwin.tar.gz"
