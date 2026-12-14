@@ -5,3 +5,9 @@ path = ["*.md", "*.json", "Formula/**/*", "LICENSE", "LICENSES/**/*"]
 precedence = "override"
 SPDX-FileCopyrightText = "2025-2026 Hugues Clouatre"
 SPDX-License-Identifier = "Apache-2.0"
+
+[[annotations]]
+path = [".github/renovate.json"]
+precedence = "override"
+SPDX-FileCopyrightText = "2025-2026 Hugues Clouatre"
+SPDX-License-Identifier = "Apache-2.0"
