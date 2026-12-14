@@ -11,3 +11,9 @@ path = [".github/renovate.json"]
 precedence = "override"
 SPDX-FileCopyrightText = "2025-2026 Hugues Clouatre"
 SPDX-License-Identifier = "Apache-2.0"
+
+[[annotations]]
+path = [".github/CODEOWNERS", ".github/ISSUE_TEMPLATE/**/*", ".github/PULL_REQUEST_TEMPLATE.md", ".github/instructions/pr-review.md", ".github/workflows/audit.yml", ".github/zizmor.yml"]
+precedence = "override"
+SPDX-FileCopyrightText = "2025-2026 Hugues Clouatre"
+SPDX-License-Identifier = "Apache-2.0"
