@@ -16,7 +16,7 @@ brew tap clouatre-labs/tap
 
 | Formula | Description |
 |---------|-------------|
-| [aptu](https://github.com/clouatre-labs/aptu) | Gamified OSS issue triage with AI assistance |
+| [aptu](https://github.com/clouatre-labs/aptu) | Gamified OSS issue triage with AI assistance (deprecated/archived) |
 | [aptu-coder](https://github.com/clouatre-labs/aptu-coder) | MCP server for code structure analysis using tree-sitter (deprecated/archived) |
 
 ## Architecture

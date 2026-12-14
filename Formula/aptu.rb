@@ -2,6 +2,7 @@ class Aptu < Formula
   desc "Gamified OSS issue triage with AI assistance"
   homepage "https://github.com/clouatre-labs/aptu"
   license "Apache-2.0"
+  deprecate! date: "2026-12-13", because: :repo_archived
   
   if OS.mac? && Hardware::CPU.arm?
     url "https://github.com/clouatre-labs/aptu/releases/download/v0.14.4/aptu-cli-0.14.4-aarch64-apple-darwin.tar.gz"
