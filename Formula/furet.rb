@@ -1,8 +1,8 @@
 class Furet < Formula
   desc "Local-first deterministic code review CLI"
   homepage "https://github.com/clouatre-labs/furet.sh"
-  url "https://github.com/clouatre-labs/furet.sh/archive/refs/tags/v0.2.0.tar.gz"
-  sha256 "823b58d875f4c456dcdaf5d2c7fe97349cfce16a29755452d490ef0df15442c4"
+  url "https://github.com/clouatre-labs/furet.sh/archive/refs/tags/v0.2.1.tar.gz"
+  sha256 "d59f78b02c6a573535a525ea43a8e2b9d71f7c42b606a2c383fc737ec76f2d83"
   license "Apache-2.0"
 
   depends_on "rust" => :build
