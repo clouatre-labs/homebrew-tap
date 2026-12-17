@@ -22,8 +22,9 @@ class Furet < Formula
   end
 
   def install
-    # Release archives unpack to furet-<target>/furet (targets mirror the
-    # release.yml build matrix).
+    # Release archives unpack to furet-<target>/furet, but Homebrew strips a
+    # single top-level archive directory, leaving the binary at the stage
+    # root; handle both layouts.
     target = if OS.mac?
       "aarch64-apple-darwin"
     elsif Hardware::CPU.intel?
@@ -31,7 +32,9 @@ class Furet < Formula
     else
       "aarch64-unknown-linux-gnu"
     end
-    bin.install "furet-#{target}/furet"
+    exe = %W[furet-#{target}/furet furet].find { |p| (buildpath/p).exist? }
+    odie "furet binary not found in the release archive" unless exe
+    bin.install exe
   end
 
   test do
