@@ -5,19 +5,19 @@ class Furet < Formula
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/clouatre-labs/furet.sh/releases/download/v0.5.1/furet-0.5.1-aarch64-apple-darwin.tar.gz"
-      sha256 "a4f3f707ebe00caabe5423c3dab0661d89aebd7d83a68bdaef7ccf193f4a3718"
+      url "https://github.com/clouatre-labs/furet.sh/releases/download/v0.5.2/furet-0.5.2-aarch64-apple-darwin.tar.gz"
+      sha256 "d70e72983c77f3e78fd616af7b491d897917e0812bd45b51cdb08340afa6bbaf"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/clouatre-labs/furet.sh/releases/download/v0.5.1/furet-0.5.1-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "4d1268780a09364982dec43250b2cd3544864cfe2c7745a2f30338df17a3a7d0"
+      url "https://github.com/clouatre-labs/furet.sh/releases/download/v0.5.2/furet-0.5.2-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "3dab0af672ba9a8787b20d68adb51293bf294306d63da7a719f30cd371283a12"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/clouatre-labs/furet.sh/releases/download/v0.5.1/furet-0.5.1-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "d215ceeff26c7373f21b1dfa4cd2eb67354a2bee469f95cb1456412138980676"
+      url "https://github.com/clouatre-labs/furet.sh/releases/download/v0.5.2/furet-0.5.2-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "fbd413e044a2a644fcbfaf342febe2bff3c9392851e867503d6e39d8e1290f5a"
     end
   end
 
