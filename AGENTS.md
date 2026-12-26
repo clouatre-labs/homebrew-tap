@@ -29,3 +29,11 @@ Each formula pins a release tarball URL and SHA-256 per platform
   use commit-SHA pins like existing workflows.
 - **No breaking changes.** Formula names and install paths are user-facing
   API. Removing a formula is a deprecation decision, not a cleanup.
+
+## Issues and pull requests
+
+Before writing an issue or PR body, run
+`gh repo view --json issueTemplates,pullRequestTemplates` and fill in every
+heading of the matching template. Templates are inherited from
+[clouatre-labs/.github](https://github.com/clouatre-labs/.github), so this repo
+has no copies.
