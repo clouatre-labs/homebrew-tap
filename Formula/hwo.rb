@@ -5,19 +5,19 @@ class Hwo < Formula
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/clouatre-labs/hwo/releases/download/v0.9.0/hwo-0.9.0-aarch64-apple-darwin.tar.gz"
-      sha256 "c8136d728b86f36050728c73244fab3a0d515e8543e5096996919bca132b4fa3"
+      url "https://github.com/clouatre-labs/hwo/releases/download/v0.9.1/hwo-0.9.1-aarch64-apple-darwin.tar.gz"
+      sha256 "efef80b471e5bf8d6b89b8c88e692b262ede71400b0c4b6e61108c1bb7a4cd17"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/clouatre-labs/hwo/releases/download/v0.9.0/hwo-0.9.0-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "f0d4746a232727b78483999122038d3b0275ac50b676f460d68b50e1ccd0bdf6"
+      url "https://github.com/clouatre-labs/hwo/releases/download/v0.9.1/hwo-0.9.1-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "c3846dfa635bc5ba99f43c6fb05b9f55a4d2879d31b08395722bf3d34b91bf1e"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/clouatre-labs/hwo/releases/download/v0.9.0/hwo-0.9.0-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "a1787605fd4649624b0a5efbb6f041c5b46ae3b1ede82980a4dd1631f4b50b06"
+      url "https://github.com/clouatre-labs/hwo/releases/download/v0.9.1/hwo-0.9.1-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "a427f5a8f2d70322a2461701b8957ef1d1d5c8ad44227820bfd79e329cef6c30"
     end
   end
 
